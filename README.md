@@ -40,9 +40,19 @@ Verifications:
 - use different models
 - use different chunks for texts, resolutions for measurements, number of freqs in fft
 
+Evaluation for RAG
+- preguntas
+- retrieved vectors and distance
+- save queries demonstrating good retrieved values (metrics: recall and precision, false positives, failures)
+
+Mejoramiento:
+- use
 
 
 
+
+References:
+[Dame 30 Minutos y te enseño a implementar un RAG con Embeddings -- BettaTech](https://www.youtube.com/watch?v=lBimeKh88OU)
 
 
 
