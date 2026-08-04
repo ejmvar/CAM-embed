@@ -45,7 +45,7 @@ Evaluation for RAG
 - retrieved vectors and distance
 - save queries demonstrating good retrieved values (metrics: recall and precision, false positives, failures)
 
-Mejoramiento:
+Mejoramiento: Improvement, Enhancement
 - use
 
 
