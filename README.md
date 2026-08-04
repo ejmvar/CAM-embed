@@ -35,7 +35,6 @@ Analizar que otras mediciones de distancia existen;
 - para que aplicaciones estan pensadas
 - buscar mecanismos de evaluacion de los casos concretos bajo estudio
 
-
 Verifications:
 - use different models
 - use different chunks for texts, resolutions for measurements, number of freqs in fft
@@ -46,7 +45,13 @@ Evaluation for RAG
 - save queries demonstrating good retrieved values (metrics: recall and precision, false positives, failures)
 
 Mejoramiento: Improvement, Enhancement
-- use
+- use data obtained from "Evaluation for RAG" to change the model, or how we prepare data, to gain better results
+
+
+Analizar que metricas permiten obtener resultados:
+- evaluar cuando una consulta entrega respuestas cercanas a la realidad
+- evaluar que mediciones de datos de campo aportan a la identificacion de issues reales (evaluar las distancias vectoriales para conocer que modelo/s proveen un grado de causalidad)
+
 
 
 
