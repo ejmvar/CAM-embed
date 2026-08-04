@@ -36,3 +36,17 @@ Analizar que otras mediciones de distancia existen;
 - buscar mecanismos de evaluacion de los casos concretos bajo estudio
 
 
+Verifications:
+- use different models
+- use different chunks for texts, resolutions for measurements, number of freqs in fft
+
+
+
+
+
+
+
+
+
+
+
