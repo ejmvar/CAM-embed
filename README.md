@@ -1,0 +1,38 @@
+Este proyecto propone:
+Analizar contenidos de camaras (video, termicas, termograficas)
+Analizar secuencias de audio y vibraciones (subsonicas, audio y ultrasonicas, por intensidad y fft)
+
+## La intencion es:
+producir material de auditoria a partir de mediciones reales
+Aumentar el set de datos de forma sintetica agregando:
+- ruido de video
+- ruido de temperatura
+- variaciones de amplitud e intensidad en las senales
+- variaciones y ruido en las composiciones fft
+
+Introducir el universo de datos de mantenimiento
+- conocimiento de partes
+- fechas de mantenimiento y operacion realizada
+
+
+
+Tests:
+- verificar que un dato se evalua y embebe
+- verificar la repetibilidad para mismos valores
+- verificar la variabilidad del vectorizado del embedding, la distancia entre valores reales y sinteticos segun la alteracion introducida
+
+
+Evaluar resultados de las posibles "distancias" a calcular:
+de postgresql pgvector:
+- L2 (euclidea)
+- inner product
+- cosine distance
+- Hamming
+- Jaccard
+
+Analizar que otras mediciones de distancia existen;
+- que evaluan
+- para que aplicaciones estan pensadas
+- buscar mecanismos de evaluacion de los casos concretos bajo estudio
+
+
